@@ -1,3 +1,3 @@
 1: This is the beginning of a simple story.
-2: Mira followed a trail of blue stones toward a bell ringing across the river.
+2: At dawn, Mira followed the blue stones toward a bell across the river.
 3: This is the end of the story.
